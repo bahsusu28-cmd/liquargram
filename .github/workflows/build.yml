@@ -72,7 +72,7 @@ jobs:
         path: artifacts
         
     - name: Create Release
-      uses: softprops/action-gh-release@v1
+      uses: softprops/action-gh-release@v3
       with:
         tag_name: v${{ github.run_number }}
         name: Liquargram v${{ github.run_number }}
